@@ -22,7 +22,7 @@ export const sidebarData: SidebarData = {
   },
   teams: [
     {
-      name: 'JLPTMaster',
+      name: 'KoyukiStudy',
       logo: GraduationCap,
       plan: 'JLPT N4 / N3 Study',
     },

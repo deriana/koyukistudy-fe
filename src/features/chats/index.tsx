@@ -162,9 +162,9 @@ export function Chats() {
       user_id: 1,
       role: 'assistant',
       content:
-        '[joy] おかえりなさい！(Okaerinasai!) Selamat datang di ruang latihan JLPTMaster. Tanyakan pola tata bahasa, kosakata JLPT N4/N3, atau pilih mode percakapan untuk mulai berlatih bersama.',
+        '[joy] おかえりなさい！(Okaerinasai!) Selamat datang di ruang latihan KoyukiStudy. Tanyakan pola tata bahasa, kosakata JLPT N4/N3, atau pilih mode percakapan untuk mulai berlatih bersama.',
       clean_text:
-        'おかえりなさい！(Okaerinasai!) Selamat datang di ruang latihan JLPTMaster. Tanyakan pola tata bahasa, kosakata JLPT N4/N3, atau pilih mode percakapan untuk mulai berlatih bersama.',
+        'おかえりなさい！(Okaerinasai!) Selamat datang di ruang latihan KoyukiStudy. Tanyakan pola tata bahasa, kosakata JLPT N4/N3, atau pilih mode percakapan untuk mulai berlatih bersama.',
       reading: 'おかえりなさい！今日も一緒に日本語を勉強しましょう！',
       emotion: 'joy',
       mode: 'sensei',

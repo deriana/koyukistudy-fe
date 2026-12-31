@@ -1,6 +1,10 @@
-# JLPTMaster Frontend — React + Vite + Shadcn Admin + Live2D + VOICEVOX
+<img src="assets/logo/koyukistudy.svg" width="96" alt="">
 
-Frontend web application for **JLPTMaster**, built on the [`satnaing/shadcn-admin`](https://github.com/satnaing/shadcn-admin) template with **React 19**, **TypeScript**, **Vite**, **Tailwind CSS v4**, **Offline Live2D Cubism 2/4**, and **Windows VOICEVOX TTS Voice Switcher**.
+# KoyukiStudy Frontend (`koyukistudy-fe`)
+
+Offline-first JLPT Japanese study web application — bagian dari **Koyuki Ecosystem** — built on [`satnaing/shadcn-admin`](https://github.com/satnaing/shadcn-admin) with **React 19**, **TypeScript**, **Vite**, **Tailwind CSS v4**, **Offline Live2D Cubism 2/4**, and **Windows VOICEVOX TTS Voice Switcher**.
+
+- Backend repository: **[koyukistudy-be](https://github.com/deriana/koyukistudy-be)**
 
 ---
 
@@ -29,3 +33,15 @@ npm install --legacy-peer-deps
 npm run dev
 ```
 App runs at **`http://localhost:5173`** (proxying `/api` to `http://127.0.0.1:8090`).
+
+---
+
+## Koyuki Ecosystem
+
+| Project | Description |
+| --- | --- |
+| **[Koyuki Shell](https://github.com/deriana/koyukishell)** | Hyprland desktop shell built with Quickshell |
+| **[KoyukiPlay](https://github.com/deriana/koyukiplay)** | Native C++20 media playback & SIMD audio DSP engine |
+| **[KoyukiWatch](https://github.com/deriana/koyukiwatch)** | Local & multi-source desktop media app for anime, movies & music |
+| **[KoyukiPet](https://github.com/deriana/koyukipet)** | Live2D AI desktop companion |
+| **[KoyukiStudy](https://github.com/deriana/koyukistudy-fe)** · **[API](https://github.com/deriana/koyukistudy-be)** | Offline-first JLPT Japanese study app *(this repo)* |

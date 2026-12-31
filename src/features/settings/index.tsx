@@ -28,7 +28,7 @@ export function Settings() {
     <>
       <Header>
         <div className='me-auto font-bold'>
-          JLPTMaster System, Windows VOICEVOX & Profile Settings
+          KoyukiStudy System, Windows VOICEVOX & Profile Settings
         </div>
         <VoicevoxToolbar />
         <Search />

@@ -1,5 +1,5 @@
 import { Link } from '@tanstack/react-router'
-import { GraduationCap, Moon, Sun } from '@phosphor-icons/react'
+import { Moon, Sun } from '@phosphor-icons/react'
 import { useLayout } from '@/context/layout-provider'
 import { useTheme } from '@/context/theme-provider'
 import {
@@ -85,12 +85,14 @@ export function AppSidebar() {
           to='/'
           className='flex items-center gap-3 rounded-xl px-1 py-1 transition-opacity hover:opacity-90 group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:p-0'
         >
-          <span className='flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-primary text-primary-foreground shadow-xs group-data-[collapsible=icon]:h-8 group-data-[collapsible=icon]:w-8'>
-            <GraduationCap size={19} weight='duotone' aria-hidden='true' />
-          </span>
+          <img
+            src='/images/favicon.svg'
+            alt='KoyukiStudy'
+            className='h-9 w-9 shrink-0 rounded-xl shadow-xs group-data-[collapsible=icon]:h-8 group-data-[collapsible=icon]:w-8'
+          />
           <div className='grid flex-1 text-start leading-tight group-data-[collapsible=icon]:hidden'>
             <span className='truncate text-[15px] font-bold tracking-tight text-white'>
-              JLPTMaster
+              KoyukiStudy
             </span>
             <span className='truncate text-[11px] font-medium text-[#CBD6E2]/80'>
               日本語 N4 &amp; N3 Studio

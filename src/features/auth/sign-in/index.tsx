@@ -41,7 +41,7 @@ export function SignIn() {
       }
       toast.success(
         isRegister
-          ? `Welcome to JLPTMaster, ${username}!`
+          ? `Welcome to KoyukiStudy, ${username}!`
           : `Signed in as ${username} (Offline-First SQLite Session)`
       )
       navigate({ to: '/' })
@@ -65,8 +65,8 @@ export function SignIn() {
           </div>
           <CardTitle className='text-xl tracking-tight'>
             {isRegister
-              ? 'Create JLPTMaster Study Profile'
-              : 'Sign in to JLPTMaster'}
+              ? 'Create KoyukiStudy Study Profile'
+              : 'Sign in to KoyukiStudy'}
           </CardTitle>
           <CardDescription>
             Default pre-seeded account: <code>deryana</code> /{' '}

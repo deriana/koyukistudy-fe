@@ -161,7 +161,7 @@ export function SettingsProfile() {
       ])
       const backupPayload = {
         exported_at: new Date().toISOString(),
-        app: 'JLPTMaster Offline Study Database',
+        app: 'KoyukiStudy Offline Study Database',
         profile,
         dashboard: summary.data,
         decks: decks.data,
@@ -173,7 +173,7 @@ export function SettingsProfile() {
       const url = URL.createObjectURL(blob)
       const a = document.createElement('a')
       a.href = url
-      a.download = `jlptmaster-offline-backup-${new Date().toISOString().slice(0, 10)}.json`
+      a.download = `koyukistudy-offline-backup-${new Date().toISOString().slice(0, 10)}.json`
       a.click()
       toast.success('Exported personal study database JSON backup!')
     } catch {
